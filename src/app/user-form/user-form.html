@@ -1,0 +1,63 @@
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-6">
+
+      <div class="card shadow">
+
+        <div class="card-header bg-primary text-white text-center">
+          <h4>Add User</h4>
+        </div>
+
+        <div class="card-body">
+
+          <form (ngSubmit)="saveUser()">
+
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input 
+                type="text" 
+                class="form-control"
+                [(ngModel)]="user.FullName"
+                name="FullName"
+                placeholder="Enter full name">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input 
+                type="email" 
+                class="form-control"
+                [(ngModel)]="user.Email"
+                name="Email"
+                placeholder="Enter email address">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input 
+                type="password" 
+                class="form-control"
+                [(ngModel)]="user.Password"
+                name="Password"
+                placeholder="Enter password">
+            </div>
+
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success">
+                Save User
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

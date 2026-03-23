@@ -1,0 +1,66 @@
+<div class="container mt-4">
+
+  <div class="row mb-4">
+    <div class="col text-center">
+      <h2 class="fw-bold">Welcome to Dashboard</h2>
+      <p class="text-muted">You have successfully logged in.</p>
+    </div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Auth Status -->
+    <div class="col-md-4">
+      <div class="card shadow text-center border-0">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Auth Status</h5>
+          <p class="fs-4 text-success fw-bold">Active</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Member Status -->
+    <div class="col-md-4">
+      <div class="card shadow text-center border-0">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Member Status</h5>
+          <p class="fs-4 text-success fw-bold">Active</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add User -->
+    <div class="col-md-4">
+      <div class="card shadow text-center border-0">
+        <div class="card-body">
+          <h5 class="card-title text-primary">User Management</h5>
+          <button class="btn btn-success mt-2" (click)="openUserForm()">
+            Add User
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow text-center border-0">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Weather Monitoring</h5>
+         <button  class="btn btn-success mt-2" routerLink="/weather">
+            Go to Weather Page
+        </button>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-4">
+      <div class="card shadow text-center border-0">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Weather Monitoring</h5>
+         <button  class="btn btn-success mt-2" routerLink="/users"> 
+            API User Management
+        </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>

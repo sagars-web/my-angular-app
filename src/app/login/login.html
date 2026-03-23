@@ -1,0 +1,63 @@
+<div class="login-container">
+
+  <!-- LEFT SIDE (Banner) -->
+  <div class="left-panel d-none d-md-block">
+    <img src="assets/banner.png" alt="Banner" />
+  </div>
+
+  <!-- RIGHT SIDE (Login Form) -->
+  <div class="right-panel">
+
+    <div class="login-box">
+
+      <!-- Logo -->
+      <div class="text-center mb-4">
+        <img src="assets/logo.png" alt="Access Logo" class="logo">
+      </div>
+
+      <h5 class="text-center mb-4 fw-bold">SIGN IN TO YOUR ACCOUNT</h5>
+
+      <form (ngSubmit)="login()">
+
+      <div class="form-group row align-items-center mb-3">
+  <label class="col-4 col-form-label fw-bold">USER NAME</label>
+  <div class="col-8">
+    <input
+      type="text"
+      class="form-control input-line"
+      [(ngModel)]="email"
+      name="email"
+      placeholder="Email"
+      required>
+  </div>
+</div>
+
+<div class="form-group row align-items-center mb-3">
+  <label class="col-4 col-form-label fw-bold">PASSWORD</label>
+  <div class="col-8">
+    <input
+      type="password"
+      class="form-control input-line"
+      [(ngModel)]="password"
+      name="password"
+      placeholder="Password"
+      required>
+  </div>
+</div>
+
+        <div class="d-flex justify-content-between mb-3 small-links">
+          <a href="#">Forgot Your Password?</a>
+          <a href="#">New User Registration</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 submit-btn">
+          SUBMIT
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>

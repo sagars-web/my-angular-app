@@ -1,0 +1,64 @@
+<div class="container mt-5">
+
+  <!-- Page Header -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="text-primary">
+      🌤 Weather Forecast
+    </h2>
+
+    <a routerLink="/dashboard" class="btn btn-outline-secondary">
+      ← Back to Dashboard
+    </a>
+  </div>
+
+  <!-- Card -->
+  <div class="card shadow">
+
+    <div class="card-header bg-primary text-white">
+      5 Day Weather Report
+    </div>
+
+    <div class="card-body p-0">
+
+      <table class="table table-striped table-hover mb-0 text-center">
+
+        <thead class="table-dark">
+          <tr>
+            <th>Date</th>
+            <th>Temp °C</th>
+            <th>Temp °F</th>
+            <th>Summary</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let w of (weatherData$ | async)">
+
+            <td>
+              {{ w.date | date:'mediumDate' }}
+            </td>
+
+            <td class="fw-bold text-primary">
+              {{ w.temperatureC }} °C
+            </td>
+
+            <td class="fw-bold text-danger">
+              {{ w.temperatureF }} °F
+            </td>
+
+            <td>
+              <span class="badge bg-success">
+                {{ w.summary }}
+              </span>
+            </td>
+
+          </tr>
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+</div>
